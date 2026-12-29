@@ -2,7 +2,7 @@
 
 Tiap hero dan unit memakai satu item. Ada 8 item biasa dalam lima tingkat, dan 6 pusaka legendaris yang hanya didapat dari Boss Challenge.
 
-![Tab Item di menu Unit](gambar/21-item-dan-pusaka/tab-item-di-menu-unit.jpg)
+![Tab Item di menu Unit](gambar/21-item-dan-pusaka/tab-item-di-menu-unit.webp)
 
 ## Item biasa
 

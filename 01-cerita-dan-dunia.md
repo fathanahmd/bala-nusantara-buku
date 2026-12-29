@@ -4,7 +4,7 @@ Dwipantara adalah gugusan enam pulau yang selamat karena satu janji lama: Gerban
 
 ![Enam faksi menghadapi pasukan dari enam bab](gambar/01-cerita-dan-dunia/enam-faksi-menghadapi-pasukan-dari-enam-bab.jpg)
 
-Nama wilayah, faksi, hero, dan bos sudah ada di game. Kisah yang menghubungkannya adalah usulan Claude, dengan nada heroik dan serius, dan sedikit humor pada Bangsa Buto dan Empu Lodra. Profil singkat tiap unit, musuh, dan bos juga usulan Claude, dan ada di tab masing-masing. Bagian mana pun boleh diganti.
+Ceritanya heroik dan serius, dengan sedikit humor pada Bangsa Buto dan Empu Lodra. Profil singkat tiap unit, musuh, dan bos ada di halamannya masing-masing.
 
 ## Apa arti Kala?
 

@@ -1,6 +1,6 @@
 # Unit gabungan
 
-Status: ide untuk dibahas, belum ada di game. Dari Anda: tiga unit yang sudah mencapai level maksimal digabung menjadi satu unit baru. Unit lamanya tidak hilang, tetapi tidak bisa dibawa lagi. Unit barunya mulai dari level 1 dengan statistik dasar yang sudah besar, skill baru, dan pasif baru.
+Status: masih ide, belum ada di game. Tiga unit yang sudah mencapai level maksimal digabung menjadi satu unit baru. Unit lamanya tidak hilang, tetapi tidak bisa dibawa lagi. Unit barunya mulai dari level 1 dengan statistik dasar yang sudah besar, skill baru, dan pasif baru.
 
 ![Dua belas unit gabungan: tiap hero punya dua, masing-masing dari tiga unit lamanya](gambar/31-rencana-unit-gabungan/dua-belas-unit-gabungan-tiap-hero-punya-dua-masing-masin.jpg)
 
@@ -23,7 +23,7 @@ Yang dibandingkan seluruh pasukannya, bukan satu prajurit, karena unit gabungan 
 
 ## Dua belas gabungan
 
-Nama dan idenya usulan Claude, dan susunannya boleh Anda tukar. Skill di bawah baru gagasan, dan masih harus dicek supaya tidak kembar dengan skill yang sudah ada.
+Nama, susunan, dan skill di bawah baru gagasan. Skillnya masih harus dicek supaya tidak kembar dengan skill yang sudah ada.
 
 | Hero | Bahan | Unit gabungan | Ide skill |
 | --- | --- | --- | --- |

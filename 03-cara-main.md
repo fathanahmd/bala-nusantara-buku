@@ -129,7 +129,7 @@ Bonus gold dan EXP tiap stage ada di halaman [Peta dan stage](23-peta-dan-stage.
 
 Di HP: geser medan dengan satu jari, cubit untuk zoom, lalu ketuk tombolnya.
 
-![Medan perang di HP](gambar/03-cara-main/medan-perang-di-hp.jpg)
+![Medan perang di HP](gambar/03-cara-main/medan-perang-di-hp.webp)
 
 ---
 

@@ -5,7 +5,7 @@ Halaman ini hanya berisi yang belum ada di game. Yang sudah jadi pindah ke halam
 | Urutan | Isi | Status |
 | --- | --- | --- |
 | 1 | **Evolusi 5**: Ultimate di level 100, penguatnya di level 110 | 42 Ultimate sudah dirancang di halaman [Evolusi 5](29-rencana-evolusi-5-ultimate.md). Penguatnya belum ditulis |
-| 2 | **Mantra**: versi upgrade untuk mantra yang ada, dan mantra tambahan | Ide Anda. Belum dibahas |
+| 2 | **Mantra**: versi upgrade untuk mantra yang ada, dan mantra tambahan | Baru ide, belum dirancang |
 | 3 | **Delapan pusaka Babak 2** | Belum dirancang. Boss Challenge Babak 2 sementara memberi item Gerhana |
 | 4 | **Infinity Tower**: mode terakhir Babak 2 | Aturannya ada di bawah |
 | 5 | **Babak 3 dan unit gabungan**: Dwipantara seratus tahun kemudian | Ide, ada di halaman [Babak 3](30-rencana-babak-3.md) dan [Unit gabungan](31-rencana-unit-gabungan.md) |
@@ -24,7 +24,7 @@ Mode terakhir Babak 2, dan letaknya tetap di menara yang sama di peta. Setelah s
 
 ## Titan
 
-Makhluk raksasa yang dipanggil di tengah perang dengan stok terbatas, dan tidak bisa diperintah setelah keluar. Anda memutuskan titan dikerjakan belakangan.
+Makhluk raksasa yang dipanggil di tengah perang dengan stok terbatas, dan tidak bisa diperintah setelah keluar. Titan akan dikerjakan belakangan.
 
 | Titan | Tugas yang diusulkan |
 | --- | --- |

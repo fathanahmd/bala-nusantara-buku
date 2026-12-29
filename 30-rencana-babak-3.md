@@ -1,6 +1,6 @@
 # Babak 3: Dwipantara Esok
 
-Status: ide untuk dibahas, belum ada di game. Dari Anda: ceritanya menyambung dari Babak 2, ada unit gabungan, dan tidak ada akhir yang benar-benar akhir. Selebihnya usulan Claude.
+Status: masih ide, belum ada di game. Ceritanya menyambung dari Babak 2, ada unit gabungan, dan tidak ada akhir yang benar-benar akhir.
 
 ![Sketsa peta Babak 3: enam pulau lama yang sudah berubah setelah seratus tahun, dan Kalasuba sebagai pulau ketujuh](gambar/30-rencana-babak-3/sketsa-peta-babak-3-enam-pulau-lama-yang-sudah-berubah-s.jpg)
 
@@ -44,7 +44,7 @@ Pemain kembali ke enam pulau yang dulu ia selamatkan, dan semuanya sudah berubah
 
 Jumlahnya 54 stage, nomor 76 sampai 129. Isi tiap stage belum dirinci.
 
-Sebagian musuhnya bisa memakai prajurit seperti pasukan lama Anda: Prajurit Pedang, Meriam Lela, dan seterusnya, dengan panji baru. Ceritanya masuk akal, dan modelnya sudah ada.
+Sebagian musuhnya bisa memakai prajurit seperti pasukan lama pemain: Prajurit Pedang, Meriam Lela, dan seterusnya, dengan panji baru. Ceritanya masuk akal, dan modelnya sudah ada.
 
 ## Unit gabungan dalam cerita
 

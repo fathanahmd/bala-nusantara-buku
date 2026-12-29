@@ -2,7 +2,7 @@
 
 Semua upgrade dibeli dengan gold, dan total seluruh pohonnya 133.600 gold. Isinya tiga: membuka pasukan dan mantra, memperkuat benteng, serta menambah mana dan perbekalan.
 
-![Menu Upgrade](gambar/22-upgrade/menu-upgrade.jpg)
+![Menu Upgrade](gambar/22-upgrade/menu-upgrade.webp)
 
 Upgrade mengikuti alur cabangnya. Simpul berikutnya baru bisa dibeli setelah simpul sebelumnya dimiliki.
 

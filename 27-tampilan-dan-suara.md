@@ -23,8 +23,8 @@ Ada tiga slot. Gold, hero, unit, item, dan stage terpisah di tiap slot, sedangka
 
 - Slot kosong memulai permainan baru dari stage 1, setelah game memastikan akun memang tidak menyimpan progres untuk slot itu.
 - Slot yang berisi hanya bisa dikosongkan lewat ikon hapus, dan game selalu bertanya dulu.
-- Setiap slot tersimpan di akun Claude, jadi bisa dilanjutkan dari perangkat lain. Slot yang dihapus di satu perangkat ikut terhapus di perangkat lain.
-- Kalau slot yang sama dimainkan di dua perangkat sebelum sempat tersambung, game meminta Anda memilih salah satu.
+- Setiap slot tersimpan di akun pemain, jadi bisa dilanjutkan dari perangkat lain. Slot yang dihapus di satu perangkat ikut terhapus di perangkat lain.
+- Kalau slot yang sama dimainkan di dua perangkat sebelum sempat tersambung, game meminta pemain memilih salah satu.
 - Kode simpanan di Pengaturan hanya menyalin atau mengganti slot yang sedang dibuka.
 - Untuk pindah slot, buka Pengaturan di lobby lalu pilih Ke layar awal.
 - Sebelum sebuah simpanan dihapus atau tertimpa permainan lain, salinannya disimpan dulu di akun. Ada juga satu salinan setiap hari.
@@ -55,13 +55,13 @@ Musuh, hadiah, tingkat kesulitan, dan pasukan yang dibawa. Tombol Peluang item m
 
 Tiga hero, dua unit untuk tiap hero, dan tiga mantra. Di bawahnya semua yang dimiliki, dikelompokkan per hero.
 
-![Menu Formasi](gambar/27-tampilan-dan-suara/menu-formasi.jpg)
+![Menu Formasi](gambar/27-tampilan-dan-suara/menu-formasi.webp)
 
 ### Unit
 
 Statistik, Skill Tree, item, dan evolusi. Di Skill Tree ada panah ke kartu hero atau unit yang sedang dibuka dan panah ke level sekarang.
 
-![Menu Unit](gambar/27-tampilan-dan-suara/menu-unit.jpg)
+![Menu Unit](gambar/27-tampilan-dan-suara/menu-unit.webp)
 
 Penjelasan skill punya dua pilihan. Singkat hanya satu kalimat tanpa angka. Lengkap menulis semuanya dalam satu paragraf: damage, durasi, jarak, syarat, dan Cooldown. Pilihannya berlaku juga di Indeks, termasuk untuk skill musuh, dan diingat di perangkat itu.
 
@@ -71,7 +71,7 @@ Penjelasan skill punya dua pilihan. Singkat hanya satu kalimat tanpa angka. Leng
 
 Semua hero, unit, mantra, item, dan musuh, termasuk yang belum dimiliki. Isi Boss Challenge dan Mode Gerhana baru muncul setelah modenya terbuka.
 
-![Menu Indeks](gambar/27-tampilan-dan-suara/menu-indeks.jpg)
+![Menu Indeks](gambar/27-tampilan-dan-suara/menu-indeks.webp)
 
 Setiap hero dan unit punya pilihan versi di sebelah tombol Daftar: Base sampai Evolusi 4. Gambar, nama, dan statistik mengikuti versi yang dipilih. Tab Skill selalu menampilkan kelima skill, dengan tanda Aktif atau Pasif dan keterangan di mana skill itu terbuka.
 

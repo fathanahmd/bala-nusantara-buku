@@ -20,7 +20,7 @@ Belum ada di game. Evolusi 5 terbuka di level 100 dan hanya menambah satu Ultima
 | Bintang 4 | 1.950.000 |
 | Hero | 2.250.000 |
 
-## Yang masih perlu Anda putuskan
+## Yang belum diputuskan
 
 - Setelan awal: Ultimate hero dipencet, Ultimate unit otomatis.
 - Penguat Ultimate di level 110, yang belum ditulis sama sekali.
